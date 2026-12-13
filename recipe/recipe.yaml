@@ -1,6 +1,6 @@
 context:
   name: tinytag
-  version: "2.3.2"
+  version: "2.3.3"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 021d711cdbdbf840d3b67b976cb34dadc58d2fcfd490eb74ef9602b37b991414
+  sha256: 3a0c13f821f7740d1347093c2b815d9430dc0ee61d233aa030fd6a18e08b5315
 
 build:
   noarch: python
